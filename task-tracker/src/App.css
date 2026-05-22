@@ -1,0 +1,22 @@
+body{
+    background: #ffffff;
+}
+:root{
+    --card-bg-color: #f1f1f1;
+    --badge-progress-bg: #FFDE21;
+    --badge-progress-text: #0A192F;
+}
+
+.taskcard{
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    background: var(--card-bg-color);
+    border-radius: 12px;
+    span{
+        border-radius: 6px;
+        padding: 3px;
+        background: var(--badge-progress-bg);
+        color: var(--badge-progress-text);
+    }
+}
